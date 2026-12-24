@@ -1,1 +1,1 @@
-print("Hello TerraShift")
+print("Satellite Image Analysis")
