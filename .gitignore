@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Private configuration
+.env
+
+# Satellite datasets
+/data/
+
+# Machine learning model weights
+*.pth
+*.pt
+
+# Logs
+*.log
