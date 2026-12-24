@@ -1,1 +1,1 @@
-print("Hello TerraShift")
+print("Welcome to TerraShift")
